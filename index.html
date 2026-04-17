@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>25th Anniversary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;900&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== BACKGROUND ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url("background.jpeg") no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+.overlay {
+  background: rgba(255,255,255,0.90);
+}
+
+/* ===== CINEMATIC SCROLL ===== */
+section {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* FLOWERS */
+.flower-left,
+.flower-right {
+  position: absolute;
+  top: 0;
+  width: 160px;
+  height: 100%;
+  background: url("flower.png") no-repeat center/contain;
+  opacity: 0.7;
+}
+
+.flower-left { left: 0; }
+.flower-right { right: 0; transform: scaleX(-1); }
+
+/* ===== BIG 25 (VERY LARGE) ===== */
+.big25 svg {
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* ===== TITLE ===== */
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  color: #5e3a87;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ===== STORY ===== */
+.story {
+  max-width: 950px;
+  margin: auto;
+  padding: 100px 25px;
+  line-height: 2.1;
+  font-size: 18px;
+  color: #2c2c2c;
+}
+
+/* ===== VERSES ===== */
+.verse {
+  font-style: italic;
+  text-align: center;
+  margin-top: 25px;
+  color: #444;
+}
+
+
+
+
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 280px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* ===== SECTION ===== */
+.section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+/* ===== MAP BUTTON ===== */
+.map-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #5e3a87, #7d5aa6);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 500;
+}
+
+/* ===== RSVP ===== */
+.rsvp a {
+  background: #5e3a87;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="flower-left"></div>
+<div class="flower-right"></div>
+
+<div class="big25">
+<svg viewBox="0 0 1100 400">
+
+<defs>
+
+<!-- 2 IMAGE -->
+<pattern id="img2" patternUnits="userSpaceOnUse" width="550" height="400">
+<image href="img1.jpeg" width="550" height="400"/>
+</pattern>
+
+<!-- 5 IMAGE -->
+<pattern id="img5" patternUnits="userSpaceOnUse" width="550" height="400">
+<image href="img2.jpeg" width="550" height="400"/>
+</pattern>
+
+</defs>
+
+<text x="30%" y="75%" font-size="380" font-weight="900"
+fill="url(#img2)" text-anchor="middle">2</text>
+
+<text x="70%" y="75%" font-size="380" font-weight="900"
+fill="url(#img5)" text-anchor="middle">5</text>
+
+</svg>
+</div>
+
+<h1 class="title">Silver Wedding Anniversary Thanksgiving</h1>
+
+</section>
+
+<!-- STORY -->
+<section class="story">
+
+<h2>A LOVE WRITTEN BY GOD – 25 YEARS OF GRACE</h2>
+
+<p>
+It didn’t start with perfection… it started with purpose.<br><br>
+
+Before the celebrations, before the children, before the years of memories—there was a quiet beginning. A love that looked simple on the outside, but was already being carefully written by God’s own hand.<br><br>
+
+Pst Sogie and Mr. Godwin Ebolo didn’t fully know what the future held… but heaven did.<br><br>
+
+💍 THE COVENANT THAT CHANGED EVERYTHING<br><br>
+
+🌿 THROUGH THE STORMS… GOD STAYED<br><br>
+
+🌸 THE BEAUTY OF WHAT GOD BUILT<br><br>
+
+👨‍👩‍👧‍👦 A LEGACY OF LOVE<br><br>
+
+✨ STILL STANDING … STILL BLESSED
+</p>
+
+</section>
+
+<!-- GALLERY (BEFORE SERVICE) -->
+<section class="gallery-section">
+
+<h2>Memories</h2>
+
+<div class="container">
+  <link rel="stylesheet" href="container.css">
+<img src="img1.jpeg">
+<img src="img2.jpeg">
+<img src="img3.jpeg">
+
+
+<img src="img6.jpeg">
+<img src="img7.jpeg">
+<img src="img8.jpeg">
+<img src="img9.jpeg">
+
+</div>
+
+</section>
+
+<!-- THANKSGIVING -->
+<section class="section">
+
+<h2>Thanksgiving Service</h2>
+
+<p>
+Trinity House, Zion Center<br>
+Victoria Island, Lagos<br><br>
+<strong>Time:</strong> 9:00 AM - 12:00 Noon
+</p>
+
+<a class="map-btn" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=Trinity+House+Zion+Center+Victoria+Island+Lagos">
+📍 View Location on Google Maps
+</a>
+
+</section>
+
+<!-- RECEPTION -->
+<section class="section">
+
+<h2>Reception</h2>
+
+<p>
+Waterside Venue, Lekki<br>
+5 Admiralty Road<br><br>
+<strong>Time:</strong> 2:00 PM - 11:00 PM
+</p>
+
+<a class="map-btn" target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=Waterside+Venue+Lekki+5+Admiralty+Road+Lagos">
+📍 View Location on Google Maps
+</a>
+
+</section>
+
+<!-- RSVP -->
+<section class="section">
+
+<h2>RSVP</h2>
+
+<p>Faridah - 08101882808</p>
+
+<div class="rsvp">
+<a href="https://wa.me/2348101882808">RSVP on WhatsApp</a>
+</div>
+
+</section>
+
+</div>
+
+<section>
+<div class="end-heading">
+  <link rel="stylesheet" href="container2.css">
+    Memories We Cherish
+  </div>
+
+  <div class="end-subtext">
+    A journey of love, grace, and beautiful moments shared with you.
+  </div>
+
+  <div class="end-grid">
+    <img src="img4.jpeg">
+    <img src="img5.jpeg">
+    <img src="img10.jpeg">
+  
+  </div>
+
+  <div class="end-thanks">
+    Thank you for coming 💜
+  </div>
+
+</section>
+
+<!-- ANIMATION SCRIPT -->
+<script>
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+}, { threshold: 0.15 });
+
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
